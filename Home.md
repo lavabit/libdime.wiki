@@ -4,7 +4,7 @@
 
 ##How to get source code.
 
-##A Gentle Tour of the Source Code.
+##A Gentle Tour of the source code.
 
 ##How to build libdime.
 
