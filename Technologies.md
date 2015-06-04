@@ -29,7 +29,7 @@ The [branching model](http://nvie.com/posts/a-successful-git-branching-model/) u
 ##C Coding
 ### Documentation
 Generate documentation from comments with [Doxygen](http://www.stack.nl/~dimitri/doxygen/).
-- [User manual](http://www.stack.nl/~dimitri/doxygen/manual/starting.html)
+- Doxygen [User manual](http://www.stack.nl/~dimitri/doxygen/manual/starting.html)
 - [Javadoc](http://www.oracle.com/technetwork/java/javase/documentation/index-jsp-135444.html) style is used for function headers.
 - [Javadoc tags and comments](http://www.oracle.com/technetwork/java/javase/documentation/index-137868.html)
 
